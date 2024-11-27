@@ -44,7 +44,7 @@ Don't forget to reboot the pi after editing:
 sudo reboot
 ```
 
-## For programming
+## To start programming
 
 To run my python codes I installed pip:
 ```
