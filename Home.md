@@ -1,0 +1,1 @@
+Here is the Chromapi wiki! Its purpose is to keep track of what I had to do to bring my robot to life.
