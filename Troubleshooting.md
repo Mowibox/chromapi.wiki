@@ -1,4 +1,4 @@
-### Issue with pip
+## Issue with pip
 If you have this output when you are using pip:
 ```
 error: externally-managed-environment
@@ -28,7 +28,7 @@ You can use the following command to bypass the error:
 sudo rm /usr/lib/python3.*/EXTERNALLY-MANAGED
 ```
 
-### Issues with GPIO permissions
+## Issues with GPIO permissions
 
 By launching the tests scripts, you may have the following permission error:
 ```
