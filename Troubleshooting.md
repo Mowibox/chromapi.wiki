@@ -22,9 +22,9 @@ error: externally-managed-environment
 note: If you believe this is a mistake, please contact your Python installation or OS distribution provider. You can override this, at the risk of breaking your Python installation or OS, by passing --break-system-packages.
 hint: See PEP 668 for the detailed specification.
 
-```bash
-You can use the following command to bypass the error:
 ```
+You can use the following command to bypass the error:
+```bash
 sudo rm /usr/lib/python3.*/EXTERNALLY-MANAGED
 ```
 
