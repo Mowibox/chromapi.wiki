@@ -1,6 +1,6 @@
 ## Issue with pip
 If you have this output when you are using pip:
-```
+```bash
 error: externally-managed-environment
 
 × This environment is externally managed
@@ -22,7 +22,7 @@ error: externally-managed-environment
 note: If you believe this is a mistake, please contact your Python installation or OS distribution provider. You can override this, at the risk of breaking your Python installation or OS, by passing --break-system-packages.
 hint: See PEP 668 for the detailed specification.
 
-```
+```bash
 You can use the following command to bypass the error:
 ```
 sudo rm /usr/lib/python3.*/EXTERNALLY-MANAGED
@@ -31,19 +31,19 @@ sudo rm /usr/lib/python3.*/EXTERNALLY-MANAGED
 ## Issues with GPIO permissions
 
 By launching the tests scripts, you may have the following permission error:
-```
+```python
 RuntimeError: No access to /dev/mem.  Try running as root!
 ```
 To fix this issue, you can create a 'gpio.rules' file:
-``` 
+```bash
 sudo nano /etc/udev/rules.d/gpio.rules
 ```
 Write this line inside the file:
 ```
 KERNEL=="gpiomem", GROUP="gpio", MODE="0660"
-```
+```bash
 Save the file and exit, then reload the udev rules:
-```
+```bash
 sudo udevadm control --reload-rules
 sudo udevadm trigger
 ```
