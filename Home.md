@@ -1,1 +1,1 @@
-Here is the Chromapi wiki! Its purpose is to keep track of what I had to do to bring my robot to life. You may start looking the 
+Here is the Chromapi wiki! Its purpose is to keep track of what I had to do to bring my robot to life. You may start looking the [Instructions for the Raspberry Pi Zero 2W configuration page.](https://github.com/Mowibox/Chromapi/wiki/Instructions-for-the-Raspberry-Pi-Zero-2-WH-configuration)
