@@ -47,3 +47,5 @@ Save the file and exit, then reload the udev rules:
 sudo udevadm control --reload-rules
 sudo udevadm trigger
 ```
+
+_If you come across any other errors, please don't hesitate to let me know._
