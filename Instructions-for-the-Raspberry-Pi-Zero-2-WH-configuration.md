@@ -84,3 +84,7 @@ Ultrasonic sensor test:
 ```
 python3 test_2.py
 ```
+
+## Troubleshooting
+
+Look at the [Troubleshooting page](https://github.com/Mowibox/Chromapi/wiki/Troubleshooting) if you encounter any issues!
