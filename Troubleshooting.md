@@ -31,7 +31,7 @@ sudo rm /usr/lib/python3.*/EXTERNALLY-MANAGED
 ## Issues with GPIO permissions
 
 By launching the tests scripts, you may have the following permission error:
-```python
+```bash
 RuntimeError: No access to /dev/mem.  Try running as root!
 ```
 To fix this issue, you can create a 'gpio.rules' file:
