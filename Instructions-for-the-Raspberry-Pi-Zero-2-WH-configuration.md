@@ -8,7 +8,7 @@ https://www.raspberrypi.com/software/
 
 Since I used the Raspberry Pi without screen (headless), I connect to the pi using ssh via the following command:
 
-```
+```bash
 ssh user@192.168.xxx.xxx
 ```
 
@@ -18,12 +18,12 @@ More infos: https://pimylifeup.com/raspberry-pi-ip-address/
 
 Once connected to the Raspberry Pi, I upgraded the packages:
 
-```
+```bash
 sudo apt update && sudo apt upgrade
 ```
 As Ubuntu does not have raspi-config natively, I have to install it manually:
 
-```
+```bash
 sudo apt-get install raspi-config
 ```
 This allows me access to the Raspberry's configurations:
@@ -40,37 +40,37 @@ Here are the parameters I modified/enabled:
 
 Don't forget to reboot the pi after editing:
 
-```
+```bash
 sudo reboot
 ```
 
 ## To start programming
 
 To run my python codes I installed pip:
-```
+```bash
 sudo apt-get install python3-pip
 ```
 
 I then installed zram-tools for reducing swap: 
-```
+```bash
 sudo apt install zram-tools
 ```
 You can check that zram-tools is well installed with this command:
-```
+```bash
 zramctl
 ```
 
 Clone the repository with git:
-```
+```bash
 git clone https://github.com/Mowibox/Chromapi.git
 ```
 
 Enter the folder:
-```
+```bash
 cd Chromapi
 ```
 And install the required python packages:
-```
+```bash
 pip install -r requirements.txt
 ```
 
