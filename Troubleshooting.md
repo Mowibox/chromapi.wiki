@@ -39,9 +39,9 @@ To fix this issue, you can create a 'gpio.rules' file:
 sudo nano /etc/udev/rules.d/gpio.rules
 ```
 Write this line inside the file:
-```
-KERNEL=="gpiomem", GROUP="gpio", MODE="0660"
 ```bash
+KERNEL=="gpiomem", GROUP="gpio", MODE="0660"
+```
 Save the file and exit, then reload the udev rules:
 ```bash
 sudo udevadm control --reload-rules
